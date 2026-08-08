@@ -4,6 +4,10 @@
     box-sizing: border-box;
 }
 
+.hidden {
+    display: none;
+}
+
 body {
     font-family: "Gabarito", sans-serif;
     background-color: lightblue;
@@ -46,6 +50,14 @@ body {
     margin-bottom: 20px;
     border: 1px solid #ccc;
     border-radius: 4px;
+}
+
+span {
+    display: block;
+    margin-top: -10px;
+    margin-bottom: 15px;
+    font-size: 13px;
+    color: red;
 }
 
 #btn {
